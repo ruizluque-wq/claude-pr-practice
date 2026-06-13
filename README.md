@@ -9,4 +9,4 @@ push it, and open a pull request.
 
 ## Getting started
 
-Clone the repo and take a look around. Theres nothing fancy here yet.
+Clone the repo and take a look around. There's nothing fancy here yet.
